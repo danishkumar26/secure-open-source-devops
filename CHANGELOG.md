@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.0] - 2026-11-28
+### Stable release of the Secure Open Source DevOps Platform MVP
+No new features — stable promotion of the v1.0.0-rc1 release candidate after final testing and docs (Day 7 complete).
+### Verified
+- Backend: 27 tests pass, ruff lint + format clean
+- Frontend: Next.js production build succeeds
+- All seven roadmap days complete; Docker Compose + GitHub Actions CI green
+
 ## [1.0.0-rc1] - 2026-11-25
 ### Release candidate for the Secure Open Source DevOps Platform MVP
 
