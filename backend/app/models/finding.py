@@ -41,7 +41,7 @@ class Finding(Base):
     file_path: Mapped[str | None] = mapped_column(sa.String(1024), nullable=True)
     line_number: Mapped[int | None] = mapped_column(sa.Integer, nullable=True)
     is_redacted: Mapped[bool] = mapped_column(sa.Boolean, nullable=False, server_default=sa.false())
-    references: Mapped[list[str] | None] = mapped_column(sa.JSON, nullable=True)
+    references: Mapped[list[str]] = mapped_column(sa.JSON, nullable=True)
     created_at: Mapped[datetime] = mapped_column(
         sa.DateTime(timezone=True), server_default=sa.func.now(), nullable=False
     )
