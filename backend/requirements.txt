@@ -13,7 +13,7 @@ psycopg[binary,pool]==3.3.9
 celery==5.7.0
 
 # HTTP client
-httpx==0.28.1
+httpx==0.29.0
 
 # Logging & monitoring
 structlog==26.1.0
